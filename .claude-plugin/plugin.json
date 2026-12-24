@@ -1,0 +1,10 @@
+{
+  "name": "ask-product-agent",
+  "version": "1.0.0",
+  "description": "Gives Claude Code a product partner. Claude asks Gemini 4 Neon in your Antigravity about product decisions and wording, they go back and forth, and /product opens a window where you read along and step in.",
+  "author": { "name": "tyhh00", "url": "https://github.com/tyhh00" },
+  "homepage": "https://github.com/tyhh00/ask-product-agent",
+  "repository": "https://github.com/tyhh00/ask-product-agent",
+  "license": "MIT",
+  "keywords": ["product", "review", "gemini", "antigravity", "multi-agent", "mcp"]
+}

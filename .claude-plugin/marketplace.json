@@ -1,0 +1,5 @@
+{
+  "name": "ask-product-agent",
+  "owner": { "name": "tyhh00" },
+  "plugins": [{ "name": "ask-product-agent", "source": "./", "description": "A product partner for Claude Code: Gemini 4 Neon in your Antigravity, with a chat window you can join." }]
+}
